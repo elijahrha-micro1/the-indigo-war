@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: the-indigo-war
+    runtime: static
+    buildCommand: test -s index.html
+    staticPublishPath: .

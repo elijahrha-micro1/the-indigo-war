@@ -1,0 +1,14 @@
+{
+  "game": "The Indigo War",
+  "version": "1.9.17",
+  "edition": "Broken Bonds \u2014 Portable Edition",
+  "entrypoint": "index.html",
+  "distribution": "Self-contained original campaign browser release",
+  "embeddedAssets": 784,
+  "bundledSourceModules": 164,
+  "bytes": 6399889,
+  "sha256": "a5975ebed46e722c6836328d9b33c1799c889b8a3468707792e57071f63f3e40",
+  "gameChangesForPublication": false,
+  "requiresBackend": false,
+  "includesPlayerSaves": false
+}
